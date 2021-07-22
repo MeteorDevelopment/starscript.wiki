@@ -26,7 +26,8 @@ String is just a bunch of text surrounded by `'` or `"`.
 Functions can only be defined in Java and can take any number of arguments. Functions are called like this: `foo()`, `bar(5, true)`.
 
 ### Maps
-Maps can only be defined in Java and act as a collection of other values. Values inside a map are accessed using `.`, for example: `player.name`.
+Maps can only be defined in Java and act as a collection of other values. Values inside a map are accessed using `.`, for example: `player.name`.  
+When converting map to a string Starscript looks for a field named `_toString` and evaluates it if it is present.
 
 ## Operators
 There are 5 operators:
