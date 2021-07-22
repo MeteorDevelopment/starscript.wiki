@@ -54,6 +54,8 @@ There are 6 operators:
 ## Standard variables
 There are 9 standard variables:
 - `PI`: Variable that hold the number of PI.
+- `time`: Returns time in `HH:mm` format. (Can be changed with StandardLib.timeFormat)
+- `date`: Returns date in `dd. MM. yyyy` format. (Can be changed with StandardLib.dateFormat)
 - `round(number)`, `round(number, decimalPlaces)`: Rounds a number to 0 or the specified number of decimal places.
 - `floor(number)`: Removes decimal places from a number without rounding.
 - `ceil(number)`: Always rounds up.
