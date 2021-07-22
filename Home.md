@@ -53,7 +53,6 @@ There are 6 operators:
 - Less equal `<=`: Will check if the first number is less or equal to the second.
 
 ## Standard variables
-There are 9 standard variables:
 - `PI`: Variable that hold the number of PI.
 - `time`: Returns time in `HH:mm` format. (Can be changed with StandardLib.timeFormat)
 - `date`: Returns date in `dd. MM. yyyy` format. (Can be changed with StandardLib.dateFormat)
