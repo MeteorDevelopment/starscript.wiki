@@ -58,6 +58,7 @@ There are 9 standard variables:
 - `floor(number)`: Removes decimal places from a number without rounding.
 - `ceil(number)`: Always rounds up.
 - `abs(number)`: Returns the absolute value of a number.
+- `random()`, `random(min, max)`: Generates a random number.
 - `toUpper(string)`: Makes every character in a string uppercase.
 - `toLower(string)`: Makes every character in a string lowercase.
 - `contains(string, string)`: Checks if the first string contains the second one.
