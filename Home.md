@@ -56,14 +56,17 @@ There are 6 operators:
 - `PI`: Variable that hold the number of PI.
 - `time`: Returns time in `HH:mm` format. (Can be changed with StandardLib.timeFormat)
 - `date`: Returns date in `dd. MM. yyyy` format. (Can be changed with StandardLib.dateFormat)
-- `round(number)`, `round(number, decimalPlaces)`: Rounds a number to 0 or the specified number of decimal places.
+- `round(number)`, `round(number, decimalPlaces)`: Rounds the number to 0 or the specified number of decimal places.
+- `roundToString(number)`, `roundToString(number, decimalPlaces)`: Rounds the number to 0 or the specified number of decimal places while converting the number to string  and preserving decimal place zero (such as 5 is printed as 5.0)
 - `floor(number)`: Removes decimal places from a number without rounding.
 - `ceil(number)`: Always rounds up.
 - `abs(number)`: Returns the absolute value of a number.
 - `random()`, `random(min, max)`: Generates a random number.
+- `string(value)`: Converts the value to string.
 - `toUpper(string)`: Makes every character in a string uppercase.
 - `toLower(string)`: Makes every character in a string lowercase.
 - `contains(string, string)`: Checks if the first string contains the second one.
 - `replace(string, string, string)`: Replaces every occurrence of the second string with third string in the first string.
+- `pad(value, number)`: Pads the value (automatically converted to string) to the left if the number is positive or to the right if negative.
 
 Standard variables are defined in [StandardLib](https://github.com/MeteorDevelopment/starscript/blob/master/src/main/java/meteordevelopment/starscript/StandardLib.java).
