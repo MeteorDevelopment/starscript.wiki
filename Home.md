@@ -37,6 +37,8 @@ There are 5 operators:
 - Division `/`: Will divide 2 numbers.
 - Remainder `%`: Will calculate a remainder after a division of 2 numbers.
 - Exponentiation `^`: Will raise the first number to the power of the second number.
+- And `and`: Will result in true if both values are truthy.
+- Or `or`: Will result in true if one of the values is truthy.
 
 Operators follow standard precedence and can be grouped inside parentheses `()`.
 
